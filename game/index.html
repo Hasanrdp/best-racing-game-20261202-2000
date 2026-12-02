@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harborlight Grand Prix</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04101f;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  #wrap {
+    position: relative;
+    width: min(100vw, 177.78vh);
+    height: min(100vh, 56.25vw);
+  }
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: #06182e;
+  }
+  #hint {
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    color: rgba(238, 246, 255, 0.55);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game"></canvas>
+    <div id="hint">Arrows / WASD drive &nbsp;•&nbsp; Space drift &nbsp;•&nbsp; Shift nitro &nbsp;•&nbsp; P pause &nbsp;•&nbsp; M mute</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
